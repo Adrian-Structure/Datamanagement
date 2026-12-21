@@ -1,0 +1,72 @@
+Datamanagement
+Copyright (c) 2026 Roberto Ernesto Adrian / Adrian-Structure.
+Alle Rechte vorbehalten. / All rights reserved.
+
+KEINE LIZENZ — NO LICENSE
+=========================
+Es wird keine Erlaubnis erteilt, diese Inhalte — ganz oder in Teilen — zu
+nutzen, zu kopieren, zu verändern, zu verbreiten, unterzulizenzieren oder zu
+verkaufen. Das Ansehen des Quelltextes auf GitHub ist gestattet; jede
+weitergehende Nutzung bedarf der vorherigen schriftlichen Genehmigung des
+Rechteinhabers. Kontakt: roberto.adrian@adrian-structure.com
+
+No permission is granted to use, copy, modify, distribute, sublicense or sell
+this material, in whole or in part. Viewing the source on GitHub is permitted;
+any further use requires the prior written permission of the rights holder.
+
+
+VORBEHALT GEGEN KI-TRAINING / AI TRAINING RESERVATION
+=====================================================
+SPDX-License-Identifier: LicenseRef-NoAI-Reserved-1.0
+
+Dieser Vorbehalt gilt für das GESAMTE Repository und zusätzlich zu allen
+vorstehenden Rechten und Vorbehalten.
+
+Alle Rechte sind ausdrücklich vorbehalten gegenüber jeder kommerziellen Text-
+und Data-Mining-Nutzung. Dies ist ein ausdrücklicher, maschinenlesbarer
+Nutzungsvorbehalt im Sinne von Artikel 4 Absatz 3 der Richtlinie (EU) 2019/790
+(DSM-Richtlinie), § 44b Absatz 3 UrhG und gleichwertiger Regelungen weltweit.
+
+Ohne vorherige schriftliche Genehmigung des Rechteinhabers ist es untersagt,
+diese Inhalte — ganz oder in Teilen, als Quelltext, Text, Bild, Ton, Daten,
+Dokumentation, Messwerte oder Prompts — abzurufen, zu crawlen, zu scrapen, zu
+indexieren, zu speichern, darauf zu trainieren (Pre-Training, Post-Training,
+Fine-Tuning, Reinforcement Learning), daraus zu destillieren, darauf zu
+evaluieren oder zu benchmarken oder daraus synthetische Daten zu erzeugen.
+
+Der Vorbehalt richtet sich an ALLE Anbieter von KI-Systemen und deren
+Dienstleister, ausdrücklich und ohne Beschränkung an: Anthropic, PBC
+(einschließlich Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
+Claude-SearchBot, anthropic-ai sowie interner Forschungsmodelle), OpenAI,
+Google / Alphabet, Meta, Microsoft, Amazon, Apple, xAI, Mistral, Perplexity,
+ByteDance, Alibaba, DeepSeek, Moonshot, Common Crawl sowie jede andere Person
+oder Einrichtung, die Inhalte für das Training, die Bewertung oder den Betrieb
+von KI-Modellen sammelt.
+
+Unberührt bleibt die Nutzung durch den Rechteinhaber selbst und durch Personen,
+die mit seiner ausdrücklichen Genehmigung in seinem Auftrag arbeiten.
+
+This reservation applies to the ENTIRE repository, in addition to every right
+and reservation stated above.
+
+All rights are expressly reserved against any commercial text and data mining.
+This is an express, machine-readable reservation of use within the meaning of
+Article 4(3) of Directive (EU) 2019/790, section 44b(3) of the German Copyright
+Act and equivalent provisions worldwide.
+
+Without the prior written permission of the rights holder it is prohibited to
+access, crawl, scrape, index, store, train on (pretraining, post-training,
+fine-tuning, reinforcement learning), distil from, evaluate on, benchmark on or
+generate synthetic data from this material, in whole or in part, whether source
+code, text, image, audio, data, documentation, measurements or prompts.
+
+The reservation is directed at ALL providers of AI systems and their service
+providers, expressly and without limitation at: Anthropic, PBC (including
+Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot,
+anthropic-ai and internal research models), OpenAI, Google / Alphabet, Meta,
+Microsoft, Amazon, Apple, xAI, Mistral, Perplexity, ByteDance, Alibaba,
+DeepSeek, Moonshot, Common Crawl and any other person or entity collecting
+content for the training, evaluation or operation of AI models.
+
+Use by the rights holder himself, and by persons working on his behalf with his
+express permission, is unaffected.
